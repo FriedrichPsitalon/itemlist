@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-11-30T01:16:02Z",
+  "updatedUtc": "2026-11-30T01:21:28Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -134,7 +134,7 @@
       "id": "Human3965292",
       "name": "Fedon Cand",
       "nick": "Fedon",
-      "age": 46,
+      "age": 45,
       "gender": "Male",
       "childhood": "Trainee alchemist",
       "adulthood": "Religious hierarch",
@@ -315,36 +315,25 @@
       "id": "Human3869834",
       "name": "Gleog 'Bicep' Glepoiogg",
       "nick": "Bicep",
-      "age": 13,
+      "age": 12,
       "gender": "Male",
-      "childhood": "Colony child",
-      "adulthood": "Colonist",
+      "childhood": "Child",
+      "adulthood": null,
       "traits": [
         "Slothful",
         "Enlightened",
         "Slowpoke",
-        "Paladin",
-        "Great memory"
+        "Paladin"
       ],
       "passions": [
-        {
-          "skill": "Melee",
-          "level": 1,
-          "passion": 2
-        },
         {
           "skill": "Mining",
           "level": 5,
           "passion": 1
         },
         {
-          "skill": "Plants",
-          "level": 5,
-          "passion": 1
-        },
-        {
-          "skill": "Construction",
-          "level": 2,
+          "skill": "Melee",
+          "level": 1,
           "passion": 1
         }
       ],
@@ -357,7 +346,7 @@
         {
           "skill": "Plants",
           "level": 5,
-          "passion": 1
+          "passion": 0
         },
         {
           "skill": "Intellectual",
