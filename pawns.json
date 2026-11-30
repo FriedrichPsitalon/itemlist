@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-11-30T03:02:08Z",
+  "updatedUtc": "2026-11-30T03:03:08Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -470,17 +470,7 @@
         }
       ],
       "incapable": [],
-      "health": [
-        {
-          "kind": "injury",
-          "label": "Bruise (knife blade)",
-          "count": 2,
-          "parts": [
-            "torso",
-            "right leg"
-          ]
-        }
-      ]
+      "health": []
     }
   ]
 }
