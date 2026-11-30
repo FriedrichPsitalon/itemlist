@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-11-30T02:58:08Z",
+  "updatedUtc": "2026-11-30T02:59:08Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -457,7 +457,7 @@
         },
         {
           "skill": "Melee",
-          "level": 3,
+          "level": 4,
           "passion": 2
         },
         {
@@ -478,13 +478,59 @@
           "passion": 1
         },
         {
-          "skill": "Intellectual",
+          "skill": "Melee",
           "level": 4,
-          "passion": 0
+          "passion": 2
         }
       ],
       "incapable": [],
-      "health": []
+      "health": [
+        {
+          "kind": "injury",
+          "label": "Bruise (human fist)",
+          "count": 2,
+          "parts": [
+            "left leg",
+            "left shoulder"
+          ]
+        },
+        {
+          "kind": "injury",
+          "label": "Bruise (knife blade)",
+          "count": 8,
+          "parts": [
+            "neck",
+            "torso",
+            "right shoulder",
+            "right leg",
+            "left shoulder"
+          ]
+        },
+        {
+          "kind": "injury",
+          "label": "Crack (knife blade)",
+          "count": 1,
+          "parts": [
+            "right radius"
+          ]
+        },
+        {
+          "kind": "injury",
+          "label": "Crush (knife blade)",
+          "count": 1,
+          "parts": [
+            "left lung"
+          ]
+        },
+        {
+          "kind": "injury",
+          "label": "Cut (knife blade)",
+          "count": 1,
+          "parts": [
+            "right hand"
+          ]
+        }
+      ]
     }
   ]
 }
