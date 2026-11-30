@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-11-30T02:59:08Z",
+  "updatedUtc": "2026-11-30T03:00:08Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -121,14 +121,7 @@
         }
       ],
       "incapable": [],
-      "health": [
-        {
-          "kind": "missing",
-          "label": "Missing left second toe",
-          "count": 1,
-          "parts": []
-        }
-      ]
+      "health": []
     },
     {
       "id": "Human3965292",
@@ -189,14 +182,7 @@
       "incapable": [
         "Artistic"
       ],
-      "health": [
-        {
-          "kind": "addiction",
-          "label": "Smokeleaf dependence (withdrawal 100%)",
-          "count": 1,
-          "parts": []
-        }
-      ]
+      "health": []
     },
     {
       "id": "Human3607321",
@@ -488,9 +474,8 @@
         {
           "kind": "injury",
           "label": "Bruise (human fist)",
-          "count": 2,
+          "count": 1,
           "parts": [
-            "left leg",
             "left shoulder"
           ]
         },
@@ -499,9 +484,7 @@
           "label": "Bruise (knife blade)",
           "count": 8,
           "parts": [
-            "neck",
             "torso",
-            "right shoulder",
             "right leg",
             "left shoulder"
           ]
