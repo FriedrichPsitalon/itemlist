@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-11-30T01:05:02Z",
+  "updatedUtc": "2026-11-30T01:06:02Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -384,7 +384,7 @@
         },
         {
           "skill": "Construction",
-          "level": 11,
+          "level": 12,
           "passion": 1
         },
         {
@@ -401,7 +401,7 @@
         },
         {
           "skill": "Construction",
-          "level": 11,
+          "level": 12,
           "passion": 1
         },
         {
