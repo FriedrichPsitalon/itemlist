@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-11-30T01:09:02Z",
+  "updatedUtc": "2026-11-30T01:11:02Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -150,7 +150,7 @@
         },
         {
           "skill": "Construction",
-          "level": 14,
+          "level": 15,
           "passion": 1
         },
         {
@@ -172,7 +172,7 @@
       "topSkills": [
         {
           "skill": "Construction",
-          "level": 14,
+          "level": 15,
           "passion": 1
         },
         {
@@ -433,7 +433,7 @@
         },
         {
           "skill": "Medical",
-          "level": 18,
+          "level": 19,
           "passion": 2
         },
         {
@@ -465,7 +465,7 @@
         },
         {
           "skill": "Medical",
-          "level": 18,
+          "level": 19,
           "passion": 2
         },
         {
