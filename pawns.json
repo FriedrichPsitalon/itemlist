@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-11-30T03:01:08Z",
+  "updatedUtc": "2026-11-30T03:02:08Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -473,28 +473,11 @@
       "health": [
         {
           "kind": "injury",
-          "label": "Bruise (human fist)",
-          "count": 1,
-          "parts": [
-            "left shoulder"
-          ]
-        },
-        {
-          "kind": "injury",
           "label": "Bruise (knife blade)",
-          "count": 7,
+          "count": 2,
           "parts": [
-            "right leg",
-            "left shoulder",
-            "torso"
-          ]
-        },
-        {
-          "kind": "injury",
-          "label": "Crush (knife blade)",
-          "count": 1,
-          "parts": [
-            "left lung"
+            "torso",
+            "right leg"
           ]
         }
       ]
