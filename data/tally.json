@@ -32,7 +32,7 @@
   "antigrain warhead": 1,
   "stomach": 1,
   "Vomit rain": 1,
-  "cat": 16,
+  "cat": 17,
   "component": 170,
   "bracers of the pacifist": 1,
   "donkey meat": 5,
@@ -109,7 +109,7 @@
   "sun lamp": 1,
   "berries": 1,
   "torture crown": 2,
-  "resurrector mech serum": 1,
+  "resurrector mech serum": 2,
   "legs": 2,
   "Party": 1,
   "noses": 6,
@@ -159,5 +159,11 @@
   "shuttle engine": 1,
   "goat": 1,
   "incendiary launcher": 1,
-  "demonhide": 1000
+  "demonhide": 1000,
+  "groundbreaker": 1,
+  "ancient shopping cart": 1,
+  "animal bed": 1,
+  "psychic emanator": 6,
+  "Mad animal": 1,
+  "riding mower": 1
 }
