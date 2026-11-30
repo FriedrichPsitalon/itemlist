@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-11-30T01:14:02Z",
+  "updatedUtc": "2026-11-30T01:16:02Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -134,7 +134,7 @@
       "id": "Human3965292",
       "name": "Fedon Cand",
       "nick": "Fedon",
-      "age": 45,
+      "age": 46,
       "gender": "Male",
       "childhood": "Trainee alchemist",
       "adulthood": "Religious hierarch",
@@ -323,17 +323,28 @@
         "Slothful",
         "Enlightened",
         "Slowpoke",
-        "Paladin"
+        "Paladin",
+        "Great memory"
       ],
       "passions": [
+        {
+          "skill": "Melee",
+          "level": 1,
+          "passion": 2
+        },
         {
           "skill": "Mining",
           "level": 5,
           "passion": 1
         },
         {
-          "skill": "Melee",
-          "level": 1,
+          "skill": "Plants",
+          "level": 5,
+          "passion": 1
+        },
+        {
+          "skill": "Construction",
+          "level": 2,
           "passion": 1
         }
       ],
@@ -346,7 +357,7 @@
         {
           "skill": "Plants",
           "level": 5,
-          "passion": 0
+          "passion": 1
         },
         {
           "skill": "Intellectual",
