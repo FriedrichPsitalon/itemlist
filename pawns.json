@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-11-30T00:58:02Z",
+  "updatedUtc": "2026-11-30T00:59:02Z",
   "adoption": {
     "status": "ok",
     "sources": [
       "twitchtoolkit"
     ]
   },
-  "colonists": 10,
+  "colonists": 14,
   "unadopted": 8,
   "pawns": [
     {
