@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T01:30:48Z",
+  "updatedUtc": "2026-12-01T01:31:48Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -303,7 +303,16 @@
         }
       ],
       "incapable": [],
-      "health": []
+      "health": [
+        {
+          "kind": "injury",
+          "label": "Gunshot (charge lance)",
+          "count": 1,
+          "parts": [
+            "torso"
+          ]
+        }
+      ]
     },
     {
       "id": "Human1676175",
