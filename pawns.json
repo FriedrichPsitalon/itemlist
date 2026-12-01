@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T01:28:48Z",
+  "updatedUtc": "2026-12-01T01:29:48Z",
   "adoption": {
     "status": "ok",
     "sources": [
       "twitchtoolkit"
     ]
   },
-  "colonists": 14,
-  "unadopted": 8,
+  "colonists": 13,
+  "unadopted": 7,
   "pawns": [
     {
       "id": "Human3607273",
@@ -67,7 +67,16 @@
         }
       ],
       "incapable": [],
-      "health": []
+      "health": [
+        {
+          "kind": "injury",
+          "label": "Gunshot (charge blaster turret)",
+          "count": 1,
+          "parts": [
+            "torso"
+          ]
+        }
+      ]
     },
     {
       "id": "Human3738935",
@@ -422,61 +431,6 @@
         }
       ],
       "incapable": [],
-      "health": []
-    },
-    {
-      "id": "Human4080389",
-      "name": "Kaori Shea",
-      "nick": "Kaori",
-      "age": 40,
-      "gender": "Female",
-      "childhood": "Bully",
-      "adulthood": "Logger",
-      "traits": [
-        "Prude"
-      ],
-      "passions": [
-        {
-          "skill": "Plants",
-          "level": 11,
-          "passion": 2
-        },
-        {
-          "skill": "Shooting",
-          "level": 10,
-          "passion": 2
-        },
-        {
-          "skill": "Melee",
-          "level": 7,
-          "passion": 1
-        },
-        {
-          "skill": "Animals",
-          "level": 4,
-          "passion": 1
-        }
-      ],
-      "topSkills": [
-        {
-          "skill": "Plants",
-          "level": 11,
-          "passion": 2
-        },
-        {
-          "skill": "Shooting",
-          "level": 10,
-          "passion": 2
-        },
-        {
-          "skill": "Melee",
-          "level": 7,
-          "passion": 1
-        }
-      ],
-      "incapable": [
-        "Medical"
-      ],
       "health": []
     }
   ]
