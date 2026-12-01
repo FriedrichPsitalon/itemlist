@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T02:52:15Z",
+  "updatedUtc": "2026-12-01T02:53:15Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -30,7 +30,7 @@
         },
         {
           "skill": "Shooting",
-          "level": 12,
+          "level": 13,
           "passion": 1
         },
         {
@@ -57,7 +57,7 @@
         },
         {
           "skill": "Shooting",
-          "level": 12,
+          "level": 13,
           "passion": 1
         },
         {
@@ -321,7 +321,7 @@
       "passions": [
         {
           "skill": "Shooting",
-          "level": 13,
+          "level": 14,
           "passion": 2
         },
         {
@@ -343,7 +343,7 @@
       "topSkills": [
         {
           "skill": "Shooting",
-          "level": 13,
+          "level": 14,
           "passion": 2
         },
         {
@@ -500,18 +500,9 @@
       "health": [
         {
           "kind": "injury",
-          "label": "Bruise (chain shotgun)",
-          "count": 1,
-          "parts": [
-            "torso"
-          ]
-        },
-        {
-          "kind": "injury",
           "label": "Gunshot (chain shotgun)",
-          "count": 4,
+          "count": 3,
           "parts": [
-            "left arm",
             "right arm",
             "ribcage",
             "torso"
