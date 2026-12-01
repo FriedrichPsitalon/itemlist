@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T02:51:15Z",
+  "updatedUtc": "2026-12-01T02:52:15Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -121,7 +121,14 @@
         }
       ],
       "incapable": [],
-      "health": []
+      "health": [
+        {
+          "kind": "missing",
+          "label": "Missing left ear",
+          "count": 1,
+          "parts": []
+        }
+      ]
     },
     {
       "id": "Human3965292",
@@ -184,10 +191,49 @@
       ],
       "health": [
         {
+          "kind": "missing",
+          "label": "Missing left leg",
+          "count": 1,
+          "parts": []
+        },
+        {
           "kind": "addiction",
           "label": "Smokeleaf dependence (withdrawal 100%)",
           "count": 1,
           "parts": []
+        },
+        {
+          "kind": "injury",
+          "label": "Bruise (human fist)",
+          "count": 1,
+          "parts": [
+            "left arm"
+          ]
+        },
+        {
+          "kind": "injury",
+          "label": "Crack (human fist)",
+          "count": 1,
+          "parts": [
+            "left humerus"
+          ]
+        },
+        {
+          "kind": "injury",
+          "label": "Holy Wrath",
+          "count": 2,
+          "parts": [
+            "torso",
+            "right thumb"
+          ]
+        },
+        {
+          "kind": "injury",
+          "label": "Holy Wrath (explosion)",
+          "count": 1,
+          "parts": [
+            "head"
+          ]
         }
       ]
     },
@@ -247,7 +293,16 @@
         "Social",
         "Medical"
       ],
-      "health": []
+      "health": [
+        {
+          "kind": "injury",
+          "label": "Holy Wrath",
+          "count": 1,
+          "parts": [
+            "left leg"
+          ]
+        }
+      ]
     },
     {
       "id": "Human4069039",
@@ -303,7 +358,24 @@
         }
       ],
       "incapable": [],
-      "health": []
+      "health": [
+        {
+          "kind": "injury",
+          "label": "Gunshot",
+          "count": 1,
+          "parts": [
+            "right arm"
+          ]
+        },
+        {
+          "kind": "injury",
+          "label": "Gunshot (pump shotgun)",
+          "count": 1,
+          "parts": [
+            "left leg"
+          ]
+        }
+      ]
     },
     {
       "id": "Human1676175",
