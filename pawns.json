@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T00:54:35Z",
+  "updatedUtc": "2026-12-01T00:56:35Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -185,7 +185,7 @@
       "health": [
         {
           "kind": "addiction",
-          "label": "Smokeleaf dependence (withdrawal 60%)",
+          "label": "Smokeleaf dependence (withdrawal 61%)",
           "count": 1,
           "parts": []
         }
