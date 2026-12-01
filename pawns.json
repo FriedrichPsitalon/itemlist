@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T01:29:48Z",
+  "updatedUtc": "2026-12-01T01:30:48Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -67,16 +67,7 @@
         }
       ],
       "incapable": [],
-      "health": [
-        {
-          "kind": "injury",
-          "label": "Gunshot (charge blaster turret)",
-          "count": 1,
-          "parts": [
-            "torso"
-          ]
-        }
-      ]
+      "health": []
     },
     {
       "id": "Human3738935",
