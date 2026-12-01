@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T01:26:48Z",
+  "updatedUtc": "2026-12-01T01:27:48Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -422,7 +422,16 @@
         }
       ],
       "incapable": [],
-      "health": []
+      "health": [
+        {
+          "kind": "injury",
+          "label": "Burn",
+          "count": 1,
+          "parts": [
+            "torso"
+          ]
+        }
+      ]
     },
     {
       "id": "Human4080389",
