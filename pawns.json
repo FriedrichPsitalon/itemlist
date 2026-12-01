@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T02:46:15Z",
+  "updatedUtc": "2026-12-01T02:51:15Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -425,7 +425,27 @@
       "incapable": [
         "Medical"
       ],
-      "health": []
+      "health": [
+        {
+          "kind": "injury",
+          "label": "Bruise (chain shotgun)",
+          "count": 1,
+          "parts": [
+            "torso"
+          ]
+        },
+        {
+          "kind": "injury",
+          "label": "Gunshot (chain shotgun)",
+          "count": 4,
+          "parts": [
+            "left arm",
+            "right arm",
+            "ribcage",
+            "torso"
+          ]
+        }
+      ]
     },
     {
       "id": "Human3869834",
