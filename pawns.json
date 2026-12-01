@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T00:27:34Z",
+  "updatedUtc": "2026-12-01T00:32:34Z",
   "adoption": {
     "status": "ok",
     "sources": [
       "twitchtoolkit"
     ]
   },
-  "colonists": 14,
-  "unadopted": 8,
+  "colonists": 10,
+  "unadopted": 7,
   "pawns": [
     {
       "id": "Human3607273",
@@ -410,73 +410,6 @@
         }
       ],
       "incapable": [],
-      "health": []
-    },
-    {
-      "id": "Human1676175",
-      "name": "Squorg 'Wart' Poipoilag",
-      "nick": "Wart",
-      "age": 47,
-      "gender": "Female",
-      "childhood": "Sickly child",
-      "adulthood": "Forester",
-      "traits": [
-        "Kind",
-        "Priest"
-      ],
-      "passions": [
-        {
-          "skill": "Intellectual",
-          "level": 20,
-          "passion": 2
-        },
-        {
-          "skill": "Medical",
-          "level": 19,
-          "passion": 2
-        },
-        {
-          "skill": "Plants",
-          "level": 15,
-          "passion": 2
-        },
-        {
-          "skill": "Animals",
-          "level": 3,
-          "passion": 1
-        },
-        {
-          "skill": "Artistic",
-          "level": 2,
-          "passion": 1
-        },
-        {
-          "skill": "Cooking",
-          "level": 0,
-          "passion": 1
-        }
-      ],
-      "topSkills": [
-        {
-          "skill": "Intellectual",
-          "level": 20,
-          "passion": 2
-        },
-        {
-          "skill": "Medical",
-          "level": 19,
-          "passion": 2
-        },
-        {
-          "skill": "Plants",
-          "level": 15,
-          "passion": 2
-        }
-      ],
-      "incapable": [
-        "Melee",
-        "Shooting"
-      ],
       "health": []
     }
   ]
