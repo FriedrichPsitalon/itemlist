@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T02:18:14Z",
+  "updatedUtc": "2026-12-01T02:20:14Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -200,20 +200,16 @@
         {
           "kind": "injury",
           "label": "Bruise (human)",
-          "count": 5,
+          "count": 1,
           "parts": [
-            "torso",
-            "right leg",
-            "left fourth toe"
+            "torso"
           ]
         },
         {
           "kind": "injury",
           "label": "Crack (human)",
-          "count": 4,
+          "count": 2,
           "parts": [
-            "ribcage",
-            "right femur",
             "spine",
             "jaw"
           ]
