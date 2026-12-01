@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T02:33:15Z",
+  "updatedUtc": "2026-12-01T02:38:15Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -25,7 +25,7 @@
       "passions": [
         {
           "skill": "Mining",
-          "level": 17,
+          "level": 18,
           "passion": 2
         },
         {
@@ -52,7 +52,7 @@
       "topSkills": [
         {
           "skill": "Mining",
-          "level": 17,
+          "level": 18,
           "passion": 2
         },
         {
@@ -222,7 +222,7 @@
         },
         {
           "skill": "Animals",
-          "level": 3,
+          "level": 4,
           "passion": 1
         }
       ],
@@ -479,10 +479,12 @@
       "incapable": [],
       "health": [
         {
-          "kind": "missing",
-          "label": "Missing right arm",
+          "kind": "bionic",
+          "label": "Archotech arm",
           "count": 1,
-          "parts": []
+          "parts": [
+            "right shoulder"
+          ]
         }
       ]
     }
