@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T01:41:10Z",
+  "updatedUtc": "2026-12-01T01:42:10Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -486,16 +486,7 @@
       "incapable": [
         "Medical"
       ],
-      "health": [
-        {
-          "kind": "chronic",
-          "label": "Carcinoma (minor, stable)",
-          "count": 1,
-          "parts": [
-            "right tibia"
-          ]
-        }
-      ]
+      "health": []
     }
   ]
 }
