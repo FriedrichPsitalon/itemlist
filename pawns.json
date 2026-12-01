@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T01:00:35Z",
+  "updatedUtc": "2026-12-01T01:04:35Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -67,7 +67,16 @@
         }
       ],
       "incapable": [],
-      "health": []
+      "health": [
+        {
+          "kind": "injury",
+          "label": "Bruise (human)",
+          "count": 1,
+          "parts": [
+            "left leg"
+          ]
+        }
+      ]
     },
     {
       "id": "Human3738935",
@@ -247,7 +256,25 @@
         "Social",
         "Medical"
       ],
-      "health": []
+      "health": [
+        {
+          "kind": "injury",
+          "label": "Bruise (human)",
+          "count": 3,
+          "parts": [
+            "torso",
+            "left shoulder"
+          ]
+        },
+        {
+          "kind": "injury",
+          "label": "Crack (human)",
+          "count": 2,
+          "parts": [
+            "pelvis"
+          ]
+        }
+      ]
     },
     {
       "id": "Human4069039",
