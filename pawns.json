@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T00:56:35Z",
+  "updatedUtc": "2026-12-01T00:59:35Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -185,7 +185,7 @@
       "health": [
         {
           "kind": "addiction",
-          "label": "Smokeleaf dependence (withdrawal 61%)",
+          "label": "Smokeleaf dependence (withdrawal 62%)",
           "count": 1,
           "parts": []
         }
@@ -478,14 +478,6 @@
         "Medical"
       ],
       "health": [
-        {
-          "kind": "injury",
-          "label": "Bruise (human)",
-          "count": 1,
-          "parts": [
-            "torso"
-          ]
-        },
         {
           "kind": "injury",
           "label": "Gunshot",
