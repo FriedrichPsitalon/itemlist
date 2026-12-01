@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T01:05:35Z",
+  "updatedUtc": "2026-12-01T01:06:35Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -194,7 +194,7 @@
       "health": [
         {
           "kind": "addiction",
-          "label": "Smokeleaf dependence (withdrawal 62%)",
+          "label": "Smokeleaf dependence (withdrawal 63%)",
           "count": 1,
           "parts": []
         }
@@ -256,24 +256,7 @@
         "Social",
         "Medical"
       ],
-      "health": [
-        {
-          "kind": "injury",
-          "label": "Bruise (human)",
-          "count": 1,
-          "parts": [
-            "left shoulder"
-          ]
-        },
-        {
-          "kind": "injury",
-          "label": "Crack (human)",
-          "count": 1,
-          "parts": [
-            "pelvis"
-          ]
-        }
-      ]
+      "health": []
     },
     {
       "id": "Human4069039",
