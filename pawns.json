@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T01:39:48Z",
+  "updatedUtc": "2026-12-01T01:40:10Z",
   "adoption": {
     "status": "ok",
     "sources": [
       "twitchtoolkit"
     ]
   },
-  "colonists": 10,
-  "unadopted": 8,
+  "colonists": 13,
+  "unadopted": 7,
   "pawns": [
     {
       "id": "Human3607273",
@@ -185,7 +185,7 @@
       "health": [
         {
           "kind": "addiction",
-          "label": "Smokeleaf dependence (withdrawal 64%)",
+          "label": "Smokeleaf dependence (withdrawal 63%)",
           "count": 1,
           "parts": []
         }
@@ -431,61 +431,6 @@
         }
       ],
       "incapable": [],
-      "health": []
-    },
-    {
-      "id": "Human4080389",
-      "name": "Kaori Shea",
-      "nick": "Kaori",
-      "age": 40,
-      "gender": "Female",
-      "childhood": "Bully",
-      "adulthood": "Logger",
-      "traits": [
-        "Prude"
-      ],
-      "passions": [
-        {
-          "skill": "Shooting",
-          "level": 9,
-          "passion": 2
-        },
-        {
-          "skill": "Plants",
-          "level": 9,
-          "passion": 2
-        },
-        {
-          "skill": "Melee",
-          "level": 6,
-          "passion": 1
-        },
-        {
-          "skill": "Animals",
-          "level": 3,
-          "passion": 1
-        }
-      ],
-      "topSkills": [
-        {
-          "skill": "Shooting",
-          "level": 9,
-          "passion": 2
-        },
-        {
-          "skill": "Plants",
-          "level": 9,
-          "passion": 2
-        },
-        {
-          "skill": "Melee",
-          "level": 6,
-          "passion": 1
-        }
-      ],
-      "incapable": [
-        "Medical"
-      ],
       "health": []
     }
   ]
