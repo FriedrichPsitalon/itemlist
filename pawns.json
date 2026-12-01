@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-11-30T03:10:08Z",
+  "updatedUtc": "2026-12-01T00:06:34Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -182,7 +182,14 @@
       "incapable": [
         "Artistic"
       ],
-      "health": []
+      "health": [
+        {
+          "kind": "addiction",
+          "label": "Smokeleaf dependence (50%)",
+          "count": 1,
+          "parts": []
+        }
+      ]
     },
     {
       "id": "Human3607321",
