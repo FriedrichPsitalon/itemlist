@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T02:55:15Z",
+  "updatedUtc": "2026-12-01T02:56:15Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -390,16 +390,7 @@
       "incapable": [
         "Medical"
       ],
-      "health": [
-        {
-          "kind": "injury",
-          "label": "Gunshot (chain shotgun)",
-          "count": 1,
-          "parts": [
-            "torso"
-          ]
-        }
-      ]
+      "health": []
     },
     {
       "id": "Human3869834",
