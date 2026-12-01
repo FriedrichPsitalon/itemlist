@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T02:08:14Z",
+  "updatedUtc": "2026-12-01T02:10:14Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -400,14 +400,14 @@
         },
         {
           "skill": "Plants",
-          "level": 6,
+          "level": 7,
           "passion": 1
         }
       ],
       "topSkills": [
         {
           "skill": "Plants",
-          "level": 6,
+          "level": 7,
           "passion": 1
         },
         {
