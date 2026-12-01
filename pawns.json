@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T02:17:14Z",
+  "updatedUtc": "2026-12-01T02:18:14Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -89,7 +89,7 @@
         },
         {
           "skill": "Social",
-          "level": 10,
+          "level": 11,
           "passion": 1
         },
         {
@@ -111,7 +111,7 @@
         },
         {
           "skill": "Social",
-          "level": 10,
+          "level": 11,
           "passion": 1
         },
         {
@@ -188,6 +188,35 @@
           "label": "Smokeleaf dependence (withdrawal 100%)",
           "count": 1,
           "parts": []
+        },
+        {
+          "kind": "injury",
+          "label": "Bite (human)",
+          "count": 1,
+          "parts": [
+            "right big toe"
+          ]
+        },
+        {
+          "kind": "injury",
+          "label": "Bruise (human)",
+          "count": 5,
+          "parts": [
+            "torso",
+            "right leg",
+            "left fourth toe"
+          ]
+        },
+        {
+          "kind": "injury",
+          "label": "Crack (human)",
+          "count": 4,
+          "parts": [
+            "ribcage",
+            "right femur",
+            "spine",
+            "jaw"
+          ]
         }
       ]
     },
