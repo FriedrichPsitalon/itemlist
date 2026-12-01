@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T00:53:35Z",
+  "updatedUtc": "2026-12-01T00:54:35Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -250,61 +250,6 @@
       "health": []
     },
     {
-      "id": "Human4080389",
-      "name": "Kaori Shea",
-      "nick": "Kaori",
-      "age": 40,
-      "gender": "Female",
-      "childhood": "Bully",
-      "adulthood": "Logger",
-      "traits": [
-        "Prude"
-      ],
-      "passions": [
-        {
-          "skill": "Plants",
-          "level": 11,
-          "passion": 2
-        },
-        {
-          "skill": "Shooting",
-          "level": 10,
-          "passion": 2
-        },
-        {
-          "skill": "Melee",
-          "level": 7,
-          "passion": 1
-        },
-        {
-          "skill": "Animals",
-          "level": 4,
-          "passion": 1
-        }
-      ],
-      "topSkills": [
-        {
-          "skill": "Plants",
-          "level": 11,
-          "passion": 2
-        },
-        {
-          "skill": "Shooting",
-          "level": 10,
-          "passion": 2
-        },
-        {
-          "skill": "Melee",
-          "level": 7,
-          "passion": 1
-        }
-      ],
-      "incapable": [
-        "Medical"
-      ],
-      "health": []
-    },
-    {
       "id": "Human4069039",
       "name": "Benjamin 'Big' Howard",
       "nick": "Big",
@@ -478,6 +423,79 @@
       ],
       "incapable": [],
       "health": []
+    },
+    {
+      "id": "Human4080389",
+      "name": "Kaori Shea",
+      "nick": "Kaori",
+      "age": 40,
+      "gender": "Female",
+      "childhood": "Bully",
+      "adulthood": "Logger",
+      "traits": [
+        "Prude"
+      ],
+      "passions": [
+        {
+          "skill": "Plants",
+          "level": 11,
+          "passion": 2
+        },
+        {
+          "skill": "Shooting",
+          "level": 10,
+          "passion": 2
+        },
+        {
+          "skill": "Melee",
+          "level": 7,
+          "passion": 1
+        },
+        {
+          "skill": "Animals",
+          "level": 4,
+          "passion": 1
+        }
+      ],
+      "topSkills": [
+        {
+          "skill": "Plants",
+          "level": 11,
+          "passion": 2
+        },
+        {
+          "skill": "Shooting",
+          "level": 10,
+          "passion": 2
+        },
+        {
+          "skill": "Melee",
+          "level": 7,
+          "passion": 1
+        }
+      ],
+      "incapable": [
+        "Medical"
+      ],
+      "health": [
+        {
+          "kind": "injury",
+          "label": "Bruise (human)",
+          "count": 1,
+          "parts": [
+            "torso"
+          ]
+        },
+        {
+          "kind": "injury",
+          "label": "Gunshot",
+          "count": 2,
+          "parts": [
+            "spine",
+            "torso"
+          ]
+        }
+      ]
     }
   ]
 }
