@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T02:58:15Z",
+  "updatedUtc": "2026-12-01T02:59:15Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -235,16 +235,7 @@
         }
       ],
       "incapable": [],
-      "health": [
-        {
-          "kind": "injury",
-          "label": "Gunshot (pump shotgun)",
-          "count": 1,
-          "parts": [
-            "left leg"
-          ]
-        }
-      ]
+      "health": []
     },
     {
       "id": "Human1676175",
@@ -497,12 +488,6 @@
         "Artistic"
       ],
       "health": [
-        {
-          "kind": "missing",
-          "label": "Missing left leg",
-          "count": 1,
-          "parts": []
-        },
         {
           "kind": "addiction",
           "label": "Smokeleaf dependence (withdrawal 100%)",
