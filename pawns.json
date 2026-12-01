@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T01:22:47Z",
+  "updatedUtc": "2026-12-01T01:24:48Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -307,9 +307,10 @@
         {
           "kind": "injury",
           "label": "Blazing Power (blazing power)",
-          "count": 1,
+          "count": 2,
           "parts": [
-            "left leg"
+            "left leg",
+            "torso"
           ]
         },
         {
@@ -318,6 +319,14 @@
           "count": 1,
           "parts": [
             "left arm"
+          ]
+        },
+        {
+          "kind": "injury",
+          "label": "Bruise (needle gun barrel)",
+          "count": 1,
+          "parts": [
+            "left thumb"
           ]
         }
       ]
