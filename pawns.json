@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T02:53:15Z",
+  "updatedUtc": "2026-12-01T02:54:15Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -127,113 +127,6 @@
           "label": "Missing left ear",
           "count": 1,
           "parts": []
-        }
-      ]
-    },
-    {
-      "id": "Human3965292",
-      "name": "Fedon Cand",
-      "nick": "Fedon",
-      "age": 46,
-      "gender": "Male",
-      "childhood": "Trainee alchemist",
-      "adulthood": "Religious hierarch",
-      "traits": [
-        "Stoner",
-        "Martial artist"
-      ],
-      "passions": [
-        {
-          "skill": "Medical",
-          "level": 12,
-          "passion": 2
-        },
-        {
-          "skill": "Construction",
-          "level": 15,
-          "passion": 1
-        },
-        {
-          "skill": "Cooking",
-          "level": 12,
-          "passion": 1
-        },
-        {
-          "skill": "Social",
-          "level": 11,
-          "passion": 1
-        },
-        {
-          "skill": "Intellectual",
-          "level": 7,
-          "passion": 1
-        }
-      ],
-      "topSkills": [
-        {
-          "skill": "Construction",
-          "level": 15,
-          "passion": 1
-        },
-        {
-          "skill": "Medical",
-          "level": 12,
-          "passion": 2
-        },
-        {
-          "skill": "Cooking",
-          "level": 12,
-          "passion": 1
-        }
-      ],
-      "incapable": [
-        "Artistic"
-      ],
-      "health": [
-        {
-          "kind": "missing",
-          "label": "Missing left leg",
-          "count": 1,
-          "parts": []
-        },
-        {
-          "kind": "addiction",
-          "label": "Smokeleaf dependence (withdrawal 100%)",
-          "count": 1,
-          "parts": []
-        },
-        {
-          "kind": "injury",
-          "label": "Bruise (human fist)",
-          "count": 1,
-          "parts": [
-            "left arm"
-          ]
-        },
-        {
-          "kind": "injury",
-          "label": "Crack (human fist)",
-          "count": 1,
-          "parts": [
-            "left humerus"
-          ]
-        },
-        {
-          "kind": "injury",
-          "label": "Holy Wrath",
-          "count": 2,
-          "parts": [
-            "torso",
-            "right thumb"
-          ]
-        },
-        {
-          "kind": "injury",
-          "label": "Holy Wrath (explosion)",
-          "count": 1,
-          "parts": [
-            "head"
-          ]
         }
       ]
     },
@@ -501,9 +394,8 @@
         {
           "kind": "injury",
           "label": "Gunshot (chain shotgun)",
-          "count": 3,
+          "count": 2,
           "parts": [
-            "right arm",
             "ribcage",
             "torso"
           ]
@@ -575,6 +467,89 @@
           "count": 1,
           "parts": [
             "right eye"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Human3965292",
+      "name": "Fedon Cand",
+      "nick": "Fedon",
+      "age": 46,
+      "gender": "Male",
+      "childhood": "Trainee alchemist",
+      "adulthood": "Religious hierarch",
+      "traits": [
+        "Stoner",
+        "Martial artist"
+      ],
+      "passions": [
+        {
+          "skill": "Medical",
+          "level": 12,
+          "passion": 2
+        },
+        {
+          "skill": "Construction",
+          "level": 15,
+          "passion": 1
+        },
+        {
+          "skill": "Cooking",
+          "level": 12,
+          "passion": 1
+        },
+        {
+          "skill": "Social",
+          "level": 11,
+          "passion": 1
+        },
+        {
+          "skill": "Intellectual",
+          "level": 7,
+          "passion": 1
+        }
+      ],
+      "topSkills": [
+        {
+          "skill": "Construction",
+          "level": 15,
+          "passion": 1
+        },
+        {
+          "skill": "Medical",
+          "level": 12,
+          "passion": 2
+        },
+        {
+          "skill": "Cooking",
+          "level": 12,
+          "passion": 1
+        }
+      ],
+      "incapable": [
+        "Artistic"
+      ],
+      "health": [
+        {
+          "kind": "missing",
+          "label": "Missing left leg",
+          "count": 1,
+          "parts": []
+        },
+        {
+          "kind": "addiction",
+          "label": "Smokeleaf dependence (withdrawal 100%)",
+          "count": 1,
+          "parts": []
+        },
+        {
+          "kind": "injury",
+          "label": "Holy Wrath",
+          "count": 2,
+          "parts": [
+            "torso",
+            "right thumb"
           ]
         }
       ]
