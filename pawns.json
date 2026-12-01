@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T02:38:15Z",
+  "updatedUtc": "2026-12-01T02:40:15Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -484,6 +484,14 @@
           "count": 1,
           "parts": [
             "right shoulder"
+          ]
+        },
+        {
+          "kind": "bionic",
+          "label": "Archotech eye",
+          "count": 1,
+          "parts": [
+            "right eye"
           ]
         }
       ]
