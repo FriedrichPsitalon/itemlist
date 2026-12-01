@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T00:25:34Z",
+  "updatedUtc": "2026-12-01T00:26:34Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -455,20 +455,20 @@
         },
         {
           "skill": "Plants",
-          "level": 5,
+          "level": 6,
           "passion": 1
         }
       ],
       "topSkills": [
         {
+          "skill": "Plants",
+          "level": 6,
+          "passion": 1
+        },
+        {
           "skill": "Mining",
           "level": 5,
           "passion": 2
-        },
-        {
-          "skill": "Plants",
-          "level": 5,
-          "passion": 1
         },
         {
           "skill": "Melee",
