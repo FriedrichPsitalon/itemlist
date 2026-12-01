@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T02:21:14Z",
+  "updatedUtc": "2026-12-01T02:23:14Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -188,14 +188,6 @@
           "label": "Smokeleaf dependence (withdrawal 100%)",
           "count": 1,
           "parts": []
-        },
-        {
-          "kind": "injury",
-          "label": "Bite (human)",
-          "count": 1,
-          "parts": [
-            "right big toe"
-          ]
         }
       ]
     },
