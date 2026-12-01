@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T01:34:48Z",
+  "updatedUtc": "2026-12-01T01:38:48Z",
   "adoption": {
     "status": "ok",
     "sources": [
       "twitchtoolkit"
     ]
   },
-  "colonists": 13,
-  "unadopted": 7,
+  "colonists": 10,
+  "unadopted": 8,
   "pawns": [
     {
       "id": "Human3607273",
@@ -432,6 +432,70 @@
       ],
       "incapable": [],
       "health": []
+    },
+    {
+      "id": "Human4080389",
+      "name": "Kaori Shea",
+      "nick": "Kaori",
+      "age": 40,
+      "gender": "Female",
+      "childhood": "Bully",
+      "adulthood": "Logger",
+      "traits": [
+        "Prude"
+      ],
+      "passions": [
+        {
+          "skill": "Shooting",
+          "level": 9,
+          "passion": 2
+        },
+        {
+          "skill": "Plants",
+          "level": 9,
+          "passion": 2
+        },
+        {
+          "skill": "Melee",
+          "level": 6,
+          "passion": 1
+        },
+        {
+          "skill": "Animals",
+          "level": 3,
+          "passion": 1
+        }
+      ],
+      "topSkills": [
+        {
+          "skill": "Shooting",
+          "level": 9,
+          "passion": 2
+        },
+        {
+          "skill": "Plants",
+          "level": 9,
+          "passion": 2
+        },
+        {
+          "skill": "Melee",
+          "level": 6,
+          "passion": 1
+        }
+      ],
+      "incapable": [
+        "Medical"
+      ],
+      "health": [
+        {
+          "kind": "chronic",
+          "label": "Dementia",
+          "count": 1,
+          "parts": [
+            "brain"
+          ]
+        }
+      ]
     }
   ]
 }
