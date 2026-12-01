@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T01:40:10Z",
+  "updatedUtc": "2026-12-01T01:41:10Z",
   "adoption": {
     "status": "ok",
     "sources": [
       "twitchtoolkit"
     ]
   },
-  "colonists": 13,
-  "unadopted": 7,
+  "colonists": 14,
+  "unadopted": 8,
   "pawns": [
     {
       "id": "Human3607273",
@@ -432,6 +432,70 @@
       ],
       "incapable": [],
       "health": []
+    },
+    {
+      "id": "Human4080389",
+      "name": "Kaori Shea",
+      "nick": "Kaori",
+      "age": 40,
+      "gender": "Female",
+      "childhood": "Bully",
+      "adulthood": "Logger",
+      "traits": [
+        "Prude"
+      ],
+      "passions": [
+        {
+          "skill": "Plants",
+          "level": 10,
+          "passion": 2
+        },
+        {
+          "skill": "Shooting",
+          "level": 9,
+          "passion": 2
+        },
+        {
+          "skill": "Melee",
+          "level": 6,
+          "passion": 1
+        },
+        {
+          "skill": "Animals",
+          "level": 3,
+          "passion": 1
+        }
+      ],
+      "topSkills": [
+        {
+          "skill": "Plants",
+          "level": 10,
+          "passion": 2
+        },
+        {
+          "skill": "Shooting",
+          "level": 9,
+          "passion": 2
+        },
+        {
+          "skill": "Melee",
+          "level": 6,
+          "passion": 1
+        }
+      ],
+      "incapable": [
+        "Medical"
+      ],
+      "health": [
+        {
+          "kind": "chronic",
+          "label": "Carcinoma (minor, stable)",
+          "count": 1,
+          "parts": [
+            "right tibia"
+          ]
+        }
+      ]
     }
   ]
 }
