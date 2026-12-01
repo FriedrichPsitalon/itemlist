@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T02:31:15Z",
+  "updatedUtc": "2026-12-01T02:32:15Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -477,7 +477,22 @@
         }
       ],
       "incapable": [],
-      "health": []
+      "health": [
+        {
+          "kind": "missing",
+          "label": "Missing right arm",
+          "count": 1,
+          "parts": []
+        },
+        {
+          "kind": "injury",
+          "label": "Shredded (sniper rifle bullet)",
+          "count": 1,
+          "parts": [
+            "left fourth toe"
+          ]
+        }
+      ]
     }
   ]
 }
