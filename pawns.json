@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T01:24:48Z",
+  "updatedUtc": "2026-12-01T01:26:48Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -303,33 +303,7 @@
         }
       ],
       "incapable": [],
-      "health": [
-        {
-          "kind": "injury",
-          "label": "Blazing Power (blazing power)",
-          "count": 2,
-          "parts": [
-            "left leg",
-            "torso"
-          ]
-        },
-        {
-          "kind": "injury",
-          "label": "Bruise (lancer fist)",
-          "count": 1,
-          "parts": [
-            "left arm"
-          ]
-        },
-        {
-          "kind": "injury",
-          "label": "Bruise (needle gun barrel)",
-          "count": 1,
-          "parts": [
-            "left thumb"
-          ]
-        }
-      ]
+      "health": []
     },
     {
       "id": "Human1676175",
