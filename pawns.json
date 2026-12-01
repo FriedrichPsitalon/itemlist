@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T01:38:48Z",
+  "updatedUtc": "2026-12-01T01:39:48Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -486,16 +486,7 @@
       "incapable": [
         "Medical"
       ],
-      "health": [
-        {
-          "kind": "chronic",
-          "label": "Dementia",
-          "count": 1,
-          "parts": [
-            "brain"
-          ]
-        }
-      ]
+      "health": []
     }
   ]
 }
