@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T01:27:48Z",
+  "updatedUtc": "2026-12-01T01:28:48Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -395,7 +395,7 @@
         },
         {
           "skill": "Melee",
-          "level": 4,
+          "level": 5,
           "passion": 2
         },
         {
@@ -417,21 +417,12 @@
         },
         {
           "skill": "Melee",
-          "level": 4,
+          "level": 5,
           "passion": 2
         }
       ],
       "incapable": [],
-      "health": [
-        {
-          "kind": "injury",
-          "label": "Burn",
-          "count": 1,
-          "parts": [
-            "torso"
-          ]
-        }
-      ]
+      "health": []
     },
     {
       "id": "Human4080389",
