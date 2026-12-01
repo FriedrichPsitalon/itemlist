@@ -1,6 +1,6 @@
 {
   "marble golem": 1,
-  "steel": 2123,
+  "steel": 2623,
   "wand of fire": 3,
   "shroud of the soulreaper": 7,
   "druid spell: regrow limb": 1,
@@ -32,8 +32,8 @@
   "antigrain warhead": 1,
   "stomach": 1,
   "Vomit rain": 1,
-  "cat": 17,
-  "component": 170,
+  "cat": 27,
+  "component": 220,
   "bracers of the pacifist": 1,
   "donkey meat": 5,
   "mastodon meat": 5,
@@ -142,7 +142,7 @@
   "hemogen pack": 35,
   "hemogen amplifier": 1,
   "hay": 100,
-  "mecha-golem": 1,
+  "mecha-golem": 3,
   "piano": 1,
   "major arcane gem of resistance": 8,
   "Resource pod crash": 1,
@@ -165,5 +165,7 @@
   "animal bed": 1,
   "psychic emanator": 6,
   "Mad animal": 1,
-  "riding mower": 1
+  "riding mower": 3,
+  "plasmasword": 1,
+  "seal": 1
 }
