@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-01T02:20:14Z",
+  "updatedUtc": "2026-12-01T02:21:14Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -195,23 +195,6 @@
           "count": 1,
           "parts": [
             "right big toe"
-          ]
-        },
-        {
-          "kind": "injury",
-          "label": "Bruise (human)",
-          "count": 1,
-          "parts": [
-            "torso"
-          ]
-        },
-        {
-          "kind": "injury",
-          "label": "Crack (human)",
-          "count": 2,
-          "parts": [
-            "spine",
-            "jaw"
           ]
         }
       ]
