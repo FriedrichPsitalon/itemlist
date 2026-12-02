@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-02T01:29:49Z",
+  "updatedUtc": "2026-12-02T01:31:49Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -309,12 +309,12 @@
       ],
       "passions": [
         {
-          "skill": "Melee",
-          "level": 5,
+          "skill": "Mining",
+          "level": 6,
           "passion": 2
         },
         {
-          "skill": "Mining",
+          "skill": "Melee",
           "level": 5,
           "passion": 2
         },
@@ -331,12 +331,12 @@
           "passion": 1
         },
         {
-          "skill": "Melee",
-          "level": 5,
+          "skill": "Mining",
+          "level": 6,
           "passion": 2
         },
         {
-          "skill": "Mining",
+          "skill": "Melee",
           "level": 5,
           "passion": 2
         }
