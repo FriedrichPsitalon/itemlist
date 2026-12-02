@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-02T00:34:48Z",
+  "updatedUtc": "2026-12-02T00:35:48Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -251,13 +251,13 @@
       ],
       "passions": [
         {
-          "skill": "Intellectual",
+          "skill": "Medical",
           "level": 20,
           "passion": 2
         },
         {
-          "skill": "Medical",
-          "level": 19,
+          "skill": "Intellectual",
+          "level": 20,
           "passion": 2
         },
         {
@@ -283,13 +283,13 @@
       ],
       "topSkills": [
         {
-          "skill": "Intellectual",
+          "skill": "Medical",
           "level": 20,
           "passion": 2
         },
         {
-          "skill": "Medical",
-          "level": 19,
+          "skill": "Intellectual",
+          "level": 20,
           "passion": 2
         },
         {
