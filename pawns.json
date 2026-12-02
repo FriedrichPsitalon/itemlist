@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-02T01:06:48Z",
+  "updatedUtc": "2026-12-02T01:10:48Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -179,16 +179,7 @@
         "Social",
         "Medical"
       ],
-      "health": [
-        {
-          "kind": "injury",
-          "label": "Bite (muffalo teeth)",
-          "count": 1,
-          "parts": [
-            "torso"
-          ]
-        }
-      ]
+      "health": []
     },
     {
       "id": "Human4069039",
@@ -442,7 +433,7 @@
       "id": "Human1676175",
       "name": "Squorg 'Wart' Poipoilag",
       "nick": "Wart",
-      "age": 47,
+      "age": 48,
       "gender": "Female",
       "childhood": "Sickly child",
       "adulthood": "Forester",
