@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-02T02:00:49Z",
+  "updatedUtc": "2026-12-02T02:05:49Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -121,7 +121,22 @@
         }
       ],
       "incapable": [],
-      "health": []
+      "health": [
+        {
+          "kind": "missing",
+          "label": "Missing right kidney",
+          "count": 1,
+          "parts": []
+        },
+        {
+          "kind": "injury",
+          "label": "Gunshot (heavy charge blaster)",
+          "count": 1,
+          "parts": [
+            "torso"
+          ]
+        }
+      ]
     },
     {
       "id": "Human3607321",
@@ -290,7 +305,16 @@
       "incapable": [
         "Medical"
       ],
-      "health": []
+      "health": [
+        {
+          "kind": "injury",
+          "label": "Gunshot (heavy charge blaster)",
+          "count": 1,
+          "parts": [
+            "torso"
+          ]
+        }
+      ]
     },
     {
       "id": "Human3965292",
