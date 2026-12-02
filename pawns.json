@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-02T02:31:50Z",
+  "updatedUtc": "2026-12-02T02:33:50Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -127,14 +127,6 @@
           "label": "Missing right kidney",
           "count": 1,
           "parts": []
-        },
-        {
-          "kind": "injury",
-          "label": "Gunshot (heavy charge blaster)",
-          "count": 1,
-          "parts": [
-            "torso"
-          ]
         }
       ]
     },
