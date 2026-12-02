@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-02T02:33:50Z",
+  "updatedUtc": "2026-12-02T02:34:50Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -432,6 +432,14 @@
           "count": 1,
           "parts": [
             "right eye"
+          ]
+        },
+        {
+          "kind": "bionic",
+          "label": "Archotech leg",
+          "count": 1,
+          "parts": [
+            "right leg"
           ]
         }
       ]
