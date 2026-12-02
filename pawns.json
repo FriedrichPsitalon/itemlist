@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-02T02:24:50Z",
+  "updatedUtc": "2026-12-02T02:25:50Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -305,16 +305,7 @@
       "incapable": [
         "Medical"
       ],
-      "health": [
-        {
-          "kind": "injury",
-          "label": "Gunshot (heavy charge blaster)",
-          "count": 1,
-          "parts": [
-            "torso"
-          ]
-        }
-      ]
+      "health": []
     },
     {
       "id": "Human3965292",
