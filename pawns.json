@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-02T02:49:13Z",
+  "updatedUtc": "2026-12-02T02:50:13Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -371,7 +371,7 @@
       "id": "Human3869834",
       "name": "Gleog 'Bicep' Glepoiogg",
       "nick": "Bicep",
-      "age": 13,
+      "age": 14,
       "gender": "Male",
       "childhood": "Colony child",
       "adulthood": "Colonist",
