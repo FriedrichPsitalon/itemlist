@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-02T01:23:49Z",
+  "updatedUtc": "2026-12-02T01:29:49Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -73,7 +73,7 @@
       "id": "Human3738935",
       "name": "Shurka 'Mania' Shapovalov",
       "nick": "Mania",
-      "age": 49,
+      "age": 50,
       "gender": "Male",
       "childhood": "Coma child",
       "adulthood": "Evangelist",
