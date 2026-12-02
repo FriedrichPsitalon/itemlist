@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-02T02:43:50Z",
+  "updatedUtc": "2026-12-02T02:45:13Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -186,17 +186,7 @@
         "Medical",
         "Social"
       ],
-      "health": [
-        {
-          "kind": "injury",
-          "label": "Burn (fire wand)",
-          "count": 2,
-          "parts": [
-            "left arm",
-            "right leg"
-          ]
-        }
-      ]
+      "health": []
     },
     {
       "id": "Human4069039",
@@ -381,7 +371,7 @@
       "id": "Human3869834",
       "name": "Gleog 'Bicep' Glepoiogg",
       "nick": "Bicep",
-      "age": 14,
+      "age": 13,
       "gender": "Male",
       "childhood": "Colony child",
       "adulthood": "Colonist",
