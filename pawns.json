@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-02T00:35:48Z",
+  "updatedUtc": "2026-12-02T00:40:48Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -144,7 +144,7 @@
         },
         {
           "skill": "Shooting",
-          "level": 16,
+          "level": 17,
           "passion": 2
         },
         {
@@ -166,7 +166,7 @@
         },
         {
           "skill": "Shooting",
-          "level": 16,
+          "level": 17,
           "passion": 2
         },
         {
