@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-02T00:56:48Z",
+  "updatedUtc": "2026-12-02T01:00:48Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -179,7 +179,16 @@
         "Social",
         "Medical"
       ],
-      "health": []
+      "health": [
+        {
+          "kind": "injury",
+          "label": "Bite (muffalo teeth)",
+          "count": 1,
+          "parts": [
+            "torso"
+          ]
+        }
+      ]
     },
     {
       "id": "Human4069039",
