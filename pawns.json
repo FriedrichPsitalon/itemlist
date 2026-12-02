@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-02T02:05:49Z",
+  "updatedUtc": "2026-12-02T02:06:49Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -468,13 +468,13 @@
       ],
       "passions": [
         {
-          "skill": "Mining",
+          "skill": "Melee",
           "level": 6,
           "passion": 2
         },
         {
-          "skill": "Melee",
-          "level": 5,
+          "skill": "Mining",
+          "level": 6,
           "passion": 2
         },
         {
@@ -490,13 +490,13 @@
           "passion": 1
         },
         {
-          "skill": "Mining",
+          "skill": "Melee",
           "level": 6,
           "passion": 2
         },
         {
-          "skill": "Melee",
-          "level": 5,
+          "skill": "Mining",
+          "level": 6,
           "passion": 2
         }
       ],
@@ -516,6 +516,23 @@
           "count": 1,
           "parts": [
             "right eye"
+          ]
+        },
+        {
+          "kind": "injury",
+          "label": "Bruise (unique minigun (modified))",
+          "count": 2,
+          "parts": [
+            "torso",
+            "left leg"
+          ]
+        },
+        {
+          "kind": "injury",
+          "label": "Crack (unique minigun (modified))",
+          "count": 1,
+          "parts": [
+            "ribcage"
           ]
         }
       ]
