@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-02T01:03:48Z",
+  "updatedUtc": "2026-12-02T01:06:48Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -259,13 +259,13 @@
       ],
       "passions": [
         {
-          "skill": "Plants",
+          "skill": "Shooting",
           "level": 10,
           "passion": 2
         },
         {
-          "skill": "Shooting",
-          "level": 9,
+          "skill": "Plants",
+          "level": 10,
           "passion": 2
         },
         {
@@ -281,13 +281,13 @@
       ],
       "topSkills": [
         {
-          "skill": "Plants",
+          "skill": "Shooting",
           "level": 10,
           "passion": 2
         },
         {
-          "skill": "Shooting",
-          "level": 9,
+          "skill": "Plants",
+          "level": 10,
           "passion": 2
         },
         {
