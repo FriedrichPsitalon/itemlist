@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-02T02:06:49Z",
+  "updatedUtc": "2026-12-02T02:07:49Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -516,23 +516,6 @@
           "count": 1,
           "parts": [
             "right eye"
-          ]
-        },
-        {
-          "kind": "injury",
-          "label": "Bruise (unique minigun (modified))",
-          "count": 2,
-          "parts": [
-            "torso",
-            "left leg"
-          ]
-        },
-        {
-          "kind": "injury",
-          "label": "Crack (unique minigun (modified))",
-          "count": 1,
-          "parts": [
-            "ribcage"
           ]
         }
       ]
