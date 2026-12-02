@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-02T02:52:13Z",
+  "updatedUtc": "2026-12-02T02:54:13Z",
   "adoption": {
     "status": "ok",
     "sources": [
@@ -220,7 +220,7 @@
         },
         {
           "skill": "Melee",
-          "level": 5,
+          "level": 6,
           "passion": 1
         }
       ],
