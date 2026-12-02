@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updatedUtc": "2026-12-02T02:42:50Z",
+  "updatedUtc": "2026-12-02T02:43:50Z",
   "adoption": {
     "status": "ok",
     "sources": [
       "twitchtoolkit"
     ]
   },
-  "colonists": 10,
-  "unadopted": 6,
+  "colonists": 14,
+  "unadopted": 8,
   "pawns": [
     {
       "id": "Human3607273",
@@ -186,7 +186,17 @@
         "Medical",
         "Social"
       ],
-      "health": []
+      "health": [
+        {
+          "kind": "injury",
+          "label": "Burn (fire wand)",
+          "count": 2,
+          "parts": [
+            "left arm",
+            "right leg"
+          ]
+        }
+      ]
     },
     {
       "id": "Human4069039",
@@ -366,6 +376,150 @@
           "parts": []
         }
       ]
+    },
+    {
+      "id": "Human3869834",
+      "name": "Gleog 'Bicep' Glepoiogg",
+      "nick": "Bicep",
+      "age": 14,
+      "gender": "Male",
+      "childhood": "Colony child",
+      "adulthood": "Colonist",
+      "traits": [
+        "Slothful",
+        "Enlightened",
+        "Slowpoke",
+        "Paladin",
+        "Kind"
+      ],
+      "passions": [
+        {
+          "skill": "Melee",
+          "level": 6,
+          "passion": 2
+        },
+        {
+          "skill": "Mining",
+          "level": 6,
+          "passion": 2
+        },
+        {
+          "skill": "Plants",
+          "level": 7,
+          "passion": 1
+        }
+      ],
+      "topSkills": [
+        {
+          "skill": "Plants",
+          "level": 7,
+          "passion": 1
+        },
+        {
+          "skill": "Melee",
+          "level": 6,
+          "passion": 2
+        },
+        {
+          "skill": "Mining",
+          "level": 6,
+          "passion": 2
+        }
+      ],
+      "incapable": [],
+      "health": [
+        {
+          "kind": "bionic",
+          "label": "Archotech arm",
+          "count": 1,
+          "parts": [
+            "right shoulder"
+          ]
+        },
+        {
+          "kind": "bionic",
+          "label": "Archotech eye",
+          "count": 1,
+          "parts": [
+            "right eye"
+          ]
+        },
+        {
+          "kind": "bionic",
+          "label": "Archotech leg",
+          "count": 1,
+          "parts": [
+            "right leg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Human1676175",
+      "name": "Squorg 'Wart' Poipoilag",
+      "nick": "Wart",
+      "age": 48,
+      "gender": "Female",
+      "childhood": "Sickly child",
+      "adulthood": "Forester",
+      "traits": [
+        "Kind",
+        "Priest"
+      ],
+      "passions": [
+        {
+          "skill": "Medical",
+          "level": 20,
+          "passion": 2
+        },
+        {
+          "skill": "Intellectual",
+          "level": 20,
+          "passion": 2
+        },
+        {
+          "skill": "Plants",
+          "level": 16,
+          "passion": 2
+        },
+        {
+          "skill": "Animals",
+          "level": 3,
+          "passion": 1
+        },
+        {
+          "skill": "Artistic",
+          "level": 2,
+          "passion": 1
+        },
+        {
+          "skill": "Cooking",
+          "level": 0,
+          "passion": 1
+        }
+      ],
+      "topSkills": [
+        {
+          "skill": "Medical",
+          "level": 20,
+          "passion": 2
+        },
+        {
+          "skill": "Intellectual",
+          "level": 20,
+          "passion": 2
+        },
+        {
+          "skill": "Plants",
+          "level": 16,
+          "passion": 2
+        }
+      ],
+      "incapable": [
+        "Melee",
+        "Shooting"
+      ],
+      "health": []
     }
   ]
 }
