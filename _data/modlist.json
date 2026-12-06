@@ -310,5 +310,11 @@
     "name": "Rimstream Label Exporter",
     "steamId": null,
     "version": null
+  },
+  {
+    "author": "FriedrichPsitalon",
+    "name": "Streamer's Quality of Life",
+    "steamId": null,
+    "version": "1.0.0.0"
   }
 ]
